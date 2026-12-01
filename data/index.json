@@ -1,6 +1,25 @@
 {
-  "updated_at": "2026-12-01T03:02:00+09:00",
+  "updated_at": "2026-12-02T03:08:20+09:00",
   "talks": [
+    {
+      "id": "talk_2026-12-02",
+      "date": "2026-12-02",
+      "source": "ted-ed",
+      "primary_topic": "Psychology",
+      "tags": [
+        "personality-disorder",
+        "borderline-personality-disorder",
+        "mental-health",
+        "psychotherapy",
+        "stigma"
+      ],
+      "difficulty": "hard",
+      "title": "What is borderline personality disorder?",
+      "speaker": "Anees Bahji",
+      "duration_sec": 327,
+      "thumbnail_url": "https://pi.tedcdn.com/r/talkstar-assets.s3.amazonaws.com/production/talks/talk_191637/abe08276-d227-450a-8f4a-130b9eb7d0e6/personalitydisorders_textless.jpg",
+      "published_at": "2026-12-01T16:01:50Z"
+    },
     {
       "id": "talk_2026-11-25",
       "date": "2026-11-25",
