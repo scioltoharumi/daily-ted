@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-03T03:01:49+09:00",
+  "updated_at": "2026-12-04T03:07:04+09:00",
   "talks": [
+    {
+      "id": "talk_2026-12-04",
+      "date": "2026-12-04",
+      "source": "ted-ed",
+      "primary_topic": "Biology",
+      "tags": [
+        "prion",
+        "protein-folding",
+        "neurodegenerative-disease",
+        "alphafold",
+        "mad-cow-disease",
+        "artificial-intelligence"
+      ],
+      "difficulty": "hard",
+      "title": "The mystery behind one of the world’s deadliest diseases",
+      "speaker": "Cella Wright",
+      "duration_sec": 406,
+      "thumbnail_url": "https://pi.tedcdn.com/r/talkstar-assets.s3.amazonaws.com/production/talks/talk_194311/8309d347-e80e-4990-ba5f-34776badfe83/alphafold_textless.jpg",
+      "published_at": "2026-12-03T16:02:02Z"
+    },
     {
       "id": "talk_2026-12-02",
       "date": "2026-12-02",
