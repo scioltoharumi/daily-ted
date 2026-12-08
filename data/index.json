@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-08T03:01:23+09:00",
+  "updated_at": "2026-12-09T03:08:12+09:00",
   "talks": [
+    {
+      "id": "talk_2026-12-09",
+      "date": "2026-12-09",
+      "source": "ted-ed",
+      "primary_topic": "Health",
+      "tags": [
+        "gait",
+        "walking",
+        "biomechanics",
+        "anatomy",
+        "injury-prevention",
+        "racewalking"
+      ],
+      "difficulty": "medium",
+      "title": "How to walk correctly",
+      "speaker": "Allegra Pearl",
+      "duration_sec": 321,
+      "thumbnail_url": "https://pi.tedcdn.com/r/talkstar-assets.s3.amazonaws.com/production/talks/talk_195146/d046f846-1587-4e63-a7ea-609ece6f7a06/walkingcorrectly_textless.jpg",
+      "published_at": "2026-12-08T16:04:46Z"
+    },
     {
       "id": "talk_2026-12-04",
       "date": "2026-12-04",
