@@ -1,6 +1,25 @@
 {
-  "updated_at": "2026-12-10T03:01:19+09:00",
+  "updated_at": "2026-12-11T03:06:18+09:00",
   "talks": [
+    {
+      "id": "talk_2026-12-11",
+      "date": "2026-12-11",
+      "source": "ted-ed",
+      "primary_topic": "Mathematics",
+      "tags": [
+        "riddle",
+        "logic-puzzle",
+        "fair-division",
+        "proportionality",
+        "fractions"
+      ],
+      "difficulty": "medium",
+      "title": "Can you solve the three kingpins riddle?",
+      "speaker": "Yossi Elran",
+      "duration_sec": 311,
+      "thumbnail_url": "https://pi.tedcdn.com/r/talkstar-assets.s3.amazonaws.com/production/talks/talk_195342/4298b17c-7bf0-4198-86d4-12eccac6e593/breadloafriddle_textless.jpg",
+      "published_at": "2026-12-10T16:02:45Z"
+    },
     {
       "id": "talk_2026-12-09",
       "date": "2026-12-09",
