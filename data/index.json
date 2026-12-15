@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-15T03:01:21+09:00",
+  "updated_at": "2026-12-16T03:06:49+09:00",
   "talks": [
+    {
+      "id": "talk_2026-12-16",
+      "date": "2026-12-16",
+      "source": "ted-ed",
+      "primary_topic": "Physics",
+      "tags": [
+        "acoustics",
+        "microphone-feedback",
+        "feedback-loop",
+        "sound-engineering",
+        "compound-interest",
+        "epidemic"
+      ],
+      "difficulty": "medium",
+      "title": "Why does a microphone go eeeEEEeeeeEE?",
+      "speaker": "Shannon Odell",
+      "duration_sec": 366,
+      "thumbnail_url": "https://pi.tedcdn.com/r/talkstar-assets.s3.amazonaws.com/production/talks/talk_195517/fab1e984-4b7d-444f-81fa-db61b111cfde/microphonefeedback_textless.jpg",
+      "published_at": "2026-12-15T16:01:30Z"
+    },
     {
       "id": "talk_2026-12-11",
       "date": "2026-12-11",
