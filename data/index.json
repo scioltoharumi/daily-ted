@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-17T03:01:29+09:00",
+  "updated_at": "2026-12-18T03:01:00+09:00",
   "talks": [
+    {
+      "id": "talk_2026-12-18",
+      "date": "2026-12-18",
+      "source": "ted-ed",
+      "primary_topic": "Economics",
+      "tags": [
+        "poverty",
+        "famine",
+        "amartya-sen",
+        "development-economics",
+        "capability-approach",
+        "public-policy"
+      ],
+      "difficulty": "hard",
+      "title": "Why is it so hard to solve world hunger?",
+      "speaker": "Stephanie H. Smith",
+      "duration_sec": 407,
+      "thumbnail_url": "https://pi.tedcdn.com/r/talkstar-assets.s3.amazonaws.com/production/talks/talk_196441/8b153146-c2e5-4013-b100-7ca742847a12/globalpoverty_textless.jpg",
+      "published_at": "2026-12-17T16:01:40Z"
+    },
     {
       "id": "talk_2026-12-16",
       "date": "2026-12-16",
