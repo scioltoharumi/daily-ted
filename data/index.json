@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-22T03:01:25+09:00",
+  "updated_at": "2026-12-23T03:06:52+09:00",
   "talks": [
+    {
+      "id": "talk_2026-12-23",
+      "date": "2026-12-23",
+      "source": "ted-ed",
+      "primary_topic": "Health",
+      "tags": [
+        "sleep-inertia",
+        "sleep",
+        "neuroscience",
+        "circadian-rhythm",
+        "caffeine",
+        "nap"
+      ],
+      "difficulty": "medium",
+      "title": "Why does it sometimes feel impossible to wake up?",
+      "speaker": "Andrew McHill",
+      "duration_sec": 297,
+      "thumbnail_url": "https://pi.tedcdn.com/r/talkstar-assets.s3.amazonaws.com/production/talks/talk_196779/2e6ecaf2-1913-4798-8a40-b4d5b0b366cd/sleepinertia_textless.jpg",
+      "published_at": "2026-12-22T16:04:14Z"
+    },
     {
       "id": "talk_2026-12-18",
       "date": "2026-12-18",
